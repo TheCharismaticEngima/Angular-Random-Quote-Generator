@@ -1,0 +1,20 @@
+<div class="max-w-screen min-h-screen bg-yellow-50 py-10">
+  <div class="container mx-auto">
+    <div class="card bg-base-100 max-w-5xl mx-auto shadow-xl">
+      <div class="card-body text-center">
+        <h1 class="card-title text-gray-500 text-[3rem]">
+          {{ quote.quote }}
+        </h1>
+        <p class="text-gray-500">by {{ quote.author }}</p>
+        <button
+          class="btn btn-secondary mx-auto"
+          (click)="generateRandomQuote()"
+        >
+          Geenrate Another
+        </button>
+      </div>
+    </div>
+
+    
+  </div>
+</div>
